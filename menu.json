@@ -1,0 +1,762 @@
+[
+  {
+    "id": "4796",
+    "name": "Cascaval pane",
+    "description": "cascaval, bechamel, pesmet 180g",
+    "price": "21,00 lei",
+    "image_path": "images/product_4796.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Cascaval-pane-2-scaled.jpg"
+  },
+  {
+    "id": "4794",
+    "name": "Pui Shanghai",
+    "description": "piept pui, bechamel, pesmet, sos usturoi\n180g",
+    "price": "21,00 lei",
+    "image_path": "images/product_4794.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Pui-Shanghai.jpg"
+  },
+  {
+    "id": "4792",
+    "name": "Snitel de pui",
+    "description": "180g",
+    "price": "20,00 lei",
+    "image_path": "images/product_4792.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Snitel-piept-pui-scaled.jpg"
+  },
+  {
+    "id": "4790",
+    "name": "Crispy pane",
+    "description": "piept pui, bechamel, pesmet panko, sos usturoi\n180g",
+    "price": "21,00 lei",
+    "image_path": "images/product_4790.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Crispy-pane-2-scaled.jpg"
+  },
+  {
+    "id": "4788",
+    "name": "Ou ochi",
+    "description": "minim 2 bucati\n50g",
+    "price": "4,00 lei",
+    "image_path": "images/product_4788.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ou-Ochi-scaled.jpg"
+  },
+  {
+    "id": "1575",
+    "name": "Tigaie picanta",
+    "description": "sos de rosii, piept de pui, ceapa, ardei gras, ciuperci, ardei iute, chifla inclusa",
+    "price": "26,00 lei",
+    "image_path": "images/product_1575.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Tigaie-picanta-cu-Pui-scaled.jpg"
+  },
+  {
+    "id": "1569",
+    "name": "Omleta taraneasca",
+    "description": "3 oua, rosii, ceapa, ardei, sunca, carnati extra, cascaval, chifla inclusa",
+    "price": "23,00 lei",
+    "image_path": "images/product_1569.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Omleta-Taraneasca-scaled.jpg"
+  },
+  {
+    "id": "1568",
+    "name": "Omleta cu sunca si cascaval",
+    "description": "3 oua, sunca 50g,  cascaval 50 g, chifla inclusa",
+    "price": "20,00 lei",
+    "image_path": "images/product_1568.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Omleta-cu-sunca-si-cascaval-scaled.jpg"
+  },
+  {
+    "id": "1567",
+    "name": "Mic dejun",
+    "description": "cartofi prajti, 2 oua ochiuri, branza rasa",
+    "price": "22,00 lei",
+    "image_path": "images/product_1567.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Mic-dejun-scaled.jpg"
+  },
+  {
+    "id": "4341",
+    "name": "Crispy burger + Cartofi Steakhouse + Sos",
+    "description": "Pui Crispy, Rosii, Castraveti murati, Salata verde, Ceapa rosie, Cartofi Steakhouse, Sos",
+    "price": "43,00 lei",
+    "image_path": "images/product_4341.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Burger-Crispy-Cartofi-Strakhouse-Sos-2-1-scaled.jpg"
+  },
+  {
+    "id": "1449",
+    "name": "Halloumi Burger + Cartofi Steakhouse + sos",
+    "description": "Branza Gratar, Rosii, Castraveti murati, Salata verde, Ceapa rosie + Cartofi Steakhouse + Sos",
+    "price": "45,00 lei",
+    "image_path": "images/product_1449.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Halloumi-burger-cartofi-steakhouse-sos-11-scaled.jpg"
+  },
+  {
+    "id": "1447",
+    "name": "FFP Burger + Cartofi Steakhouse + Sos",
+    "description": "Carne de vită, Branză cedar, Roșii, Castraveți murați, Bacon, Salată verde, Ceapa rosie + Cartofi Steakhouse + Sos",
+    "price": "45,00 lei",
+    "image_path": "images/product_1447.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/FFP-Burger-cartofi-steakhouse-sos-5-scaled.jpg"
+  },
+  {
+    "id": "1444",
+    "name": "Cheeseburger + Cartofi Steakhouse + Sos",
+    "description": "Carne vită, Brânză chedar, Roșii, Castraveți murați, Salată verde + Cartofi Steakhouse + Sos",
+    "price": "43,00 lei",
+    "image_path": "images/product_1444.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Cheese-Burger-cartofi-steakhouse-sos-6-scaled.jpg"
+  },
+  {
+    "id": "1443",
+    "name": "Classic Burger + Cartofi Ssteakhouse + Sos",
+    "description": "Carne de vită, Roșii, Castraveti murați, Salată verde + Cartofi Steakhouse + Sos",
+    "price": "41,00 lei",
+    "image_path": "images/product_1443.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Classic-Burger-cartofi-steakhouse-sos-2-scaled.jpg"
+  },
+  {
+    "id": "5498",
+    "name": "Tagliatelle cu Creveti",
+    "description": "tagliatelle, creveti, rosii uscate, unt, usturoi, vin alb sec, lamaie, patrunjel\n350g",
+    "price": "46,00 lei",
+    "image_path": "images/product_5498.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2025/03/image00007-1-scaled.jpeg"
+  },
+  {
+    "id": "4373",
+    "name": "Penne Primavera",
+    "description": "penne, usturoi, ceapa, ardei gras, morcovi, brocoli, ciuperci, busuioc, sos rosii\n450g",
+    "price": "28,00 lei",
+    "image_path": "images/product_4373.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Primavera-scaled.jpg"
+  },
+  {
+    "id": "4371",
+    "name": "Penne Siciliene al Forno",
+    "description": "penne, pui, ciuperci, bacon, sos rose, mozzarella\n450g",
+    "price": "37,00 lei",
+    "image_path": "images/product_4371.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Siciliene-al-forno-scaled.jpg"
+  },
+  {
+    "id": "4369",
+    "name": "Penne Milanese",
+    "description": "penne, sunca, sos rosii, ceapa, usturoi, ciuperci, busuioc, parmezan\n450g",
+    "price": "33,00 lei",
+    "image_path": "images/product_4369.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Milanese-2-scaled.jpg"
+  },
+  {
+    "id": "4367",
+    "name": "Penne Pui si Ciuperci al Forno",
+    "description": "penne, piept de pui, ciuperci, smantana lichida, mozzarella\n450g",
+    "price": "36,00 lei",
+    "image_path": "images/product_4367.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Pui-si-Ciuperci-al-Forno-scaled.jpg"
+  },
+  {
+    "id": "4365",
+    "name": "Penne Carbonara la forno",
+    "description": "Penne, bacon, smantana lichida, mozzarella",
+    "price": "36,00 lei",
+    "image_path": "images/product_4365.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Carbonara-al-forno-scaled.jpg"
+  },
+  {
+    "id": "4363",
+    "name": "Penne Arrabiatta",
+    "description": "penne, ceapa, pepperoni, sos rosii, busuioc proaspat",
+    "price": "28,00 lei",
+    "image_path": "images/product_4363.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Arrabiata-scaled.jpg"
+  },
+  {
+    "id": "4361",
+    "name": "Ciorba de fasole cu afumatura",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "20,00 lei",
+    "image_path": "images/product_4361.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/CIorba-Fasole-cu-Afumatura-scaled.jpg"
+  },
+  {
+    "id": "1472",
+    "name": "Quattro Formaggi al Forno",
+    "description": "Penne, blue cheese, parmezan, smantana lichida, mozzarella\n450g",
+    "price": "36,00 lei",
+    "image_path": "images/product_1472.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Penne-Quattro-Formaggi-al-forno-scaled.jpg"
+  },
+  {
+    "id": "4784",
+    "name": "Meniu aripioare picante",
+    "description": "Aripioare 5 buc*- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(usturoi)- 50g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_4784.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-aripioare-picante-sos-usturoi-2-scaled.jpg"
+  },
+  {
+    "id": "1563",
+    "name": "Meniu Carnati Oltenesti Afumati",
+    "description": "4 bucăți cârnați- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos muștar- 50g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1563.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-carnati-Oltenesti-Afumati-pe-Grill-2-scaled.jpg"
+  },
+  {
+    "id": "1562",
+    "name": "Meniu Crispy",
+    "description": "5 bucăți Crispy pui- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(usturoi)- 50g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1562.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Crispy-sos-usturoi-scaled.jpg"
+  },
+  {
+    "id": "1561",
+    "name": "Meniu Frigarui de Pui",
+    "description": "2 bucăți frigărui- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1561.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-frigarui-pui-pe-Grill-scaled.jpg"
+  },
+  {
+    "id": "1560",
+    "name": "Meniu Pui Shanghai",
+    "description": "Meniu shanghai 530g\n4 sau 5 bucăți Pui Shanghai- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(usturoi)- 50g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1560.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Pui-Shanghai-sos-usturoi-scaled.jpg"
+  },
+  {
+    "id": "1559",
+    "name": "Meniu Cascaval pane",
+    "description": "3 bucăți cașcaval- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1559.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-cascaval-pane-scaled.jpg"
+  },
+  {
+    "id": "1558",
+    "name": "Meniu Snitel",
+    "description": "1 Bucată Snitel- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1558.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Snitel-2-scaled.jpg"
+  },
+  {
+    "id": "1557",
+    "name": "Meniu Carnati oltenesti proaspeti",
+    "description": "4 bucăți cârnați- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos muștar- 50g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1557.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Carnati-Oltenesti-Proaspeti-pe-Grill-scaled.jpg"
+  },
+  {
+    "id": "1556",
+    "name": "Meniu Pulpa de pui dezosata",
+    "description": "1 bucată pui- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1556.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Pulpa-de-Pui-dezosata-pe-Grill-2-scaled.jpg"
+  },
+  {
+    "id": "1555",
+    "name": "Meniu Piept de pui in sos gorgonzola",
+    "description": "1 bucată piept de pui 150 g, smantana lichida, blue cheese,patrunjel, sare piper, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "37,00 lei",
+    "image_path": "images/product_1555.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Piept-de-pui-in-sos-gorgonzola-2-scaled.jpg"
+  },
+  {
+    "id": "1554",
+    "name": "Meniu Piept de pui la gratar",
+    "description": "1 Bucată Piept Pui Dezosat- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1554.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-piept-de-pui-pe-Grill-2-scaled.jpg"
+  },
+  {
+    "id": "1553",
+    "name": "Meniu Muschi file la gratar",
+    "description": "1 Bucată Mușchi File de porc- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1553.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-muschi-file-pe-Grill-2-scaled.jpg"
+  },
+  {
+    "id": "1552",
+    "name": "Meniu ceafă de porc",
+    "description": "1 Bucată Ceafă de porc- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "35,00 lei",
+    "image_path": "images/product_1552.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-ceafa-de-porc-pe-Grill-scaled.jpg"
+  },
+  {
+    "id": "1551",
+    "name": "Meniu Mici",
+    "description": "4 bucăți mici- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(mustar)- 50g, chiflă 70g.",
+    "price": "37,00 lei",
+    "image_path": "images/product_1551.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Mici-pe-Grill-4-buc.-2-scaled.jpg"
+  },
+  {
+    "id": "4768",
+    "name": "Supa crema de linte",
+    "description": "Supa vine insotita cu crutoane\n470g",
+    "price": "18,00 lei",
+    "image_path": "images/product_4768.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Supa-crema-de-Linte-2-scaled.jpg"
+  },
+  {
+    "id": "4359",
+    "name": "Ciorba de legume",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "15,00 lei",
+    "image_path": "images/product_4359.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Legume-scaled.jpg"
+  },
+  {
+    "id": "4357",
+    "name": "Ciorba de pui",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "16,00 lei",
+    "image_path": "images/product_4357.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Pui-scaled.jpg"
+  },
+  {
+    "id": "4354",
+    "name": "Ciorba Fasole de post",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "15,00 lei",
+    "image_path": "images/product_4354.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Fasole-scaled.jpg"
+  },
+  {
+    "id": "4352",
+    "name": "Ciorba de burta",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "23,00 lei",
+    "image_path": "images/product_4352.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Burta-scaled.jpg"
+  },
+  {
+    "id": "1565",
+    "name": "Ciorba vacuta",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "20,00 lei",
+    "image_path": "images/product_1565.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Vacuta-scaled.jpg"
+  },
+  {
+    "id": "1564",
+    "name": "Ciorba perisoare",
+    "description": "Ciorbele vin insotite cu cate o chifla si ardei iute",
+    "price": "16,00 lei",
+    "image_path": "images/product_1564.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ciorba-Perisoare-scaled.jpg"
+  },
+  {
+    "id": "1471",
+    "name": "Platou Cald 10 persoane",
+    "description": "10 mici, 10 buc carnati, 20 buc pui shanghai, 10 bucati ceafa de porc, 10 bucati cascaval pane, 10 portii de cartofi prajiti, 5 salata varza, 5 salata castraveti murati, 10 chifle, 10 sosuri(5 usturoi, 5 mustar)",
+    "price": "430,00 lei",
+    "image_path": "images/product_1471.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Platou-Cald-5-persoane-2x-5-persoane-10-persoane-scaled.jpg"
+  },
+  {
+    "id": "1470",
+    "name": "Platou Cald 6 persoane",
+    "description": "6 mici, 6 buc carnati, 12 buc pui shanghai, 6 buc ceafa de porc, 6 buc cascaval pane, 6 portii cartofi prajiti, 3 salata varza, 3 salate castraveti murati,6 sosuri(ustuoroi, mustar), 6 chifle",
+    "price": "270,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "1468",
+    "name": "Platou Cald 4 persoane",
+    "description": "4 mici, 4 buc carnati, 8 buc pui shanghai, 4 buc cascaval pane, 4 portii cartofi prjiti, 2 salate varza, 2 salate castraveti murati, 4 chifle, 4 buc sosuri(usturoi, mustar), 4 chifle",
+    "price": "155,00 lei",
+    "image_path": "images/product_1468.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Platou-cald-4-persoane-scaled.jpg"
+  },
+  {
+    "id": "1467",
+    "name": "Platou Cald 2 persoane",
+    "description": "2 mici, 2 buc carnati, 4 buc pui shanghai, 2 buc cascaval pane, ceafa porc 2 buc, cartofi prajiti 2 portii, 2 salate la alegere(varza/castraveti murati), 2 sosuri usturoi, 2 sosuri mustar, 2 chifle",
+    "price": "90,00 lei",
+    "image_path": "images/product_1467.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Platou-Cald-2-persoane-2.jpg"
+  },
+  {
+    "id": "1466",
+    "name": "Platou Cald Junk",
+    "description": "Crispy 10buc, Aripioare picante 10buc, Cartofi prajiti 2 portii, salata varza 1 buc, salata muraturi 1buc, chifle 2buc, sos usturoi 2buc",
+    "price": "90,00 lei",
+    "image_path": "images/product_1466.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Platou-Cald-Junk-3-scaled.jpg"
+  },
+  {
+    "id": "4390",
+    "name": "Piept de pui in sos gorgonzola",
+    "description": "Piept de pui 150 g, smantana lichida, blue cheese, patrunjel, sare, piper",
+    "price": "25,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4388",
+    "name": "Muschi file la gratar",
+    "description": "1 bucata Muschi File Porc",
+    "price": "22,00 lei",
+    "image_path": "images/product_4388.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Muschi-file-2-scaled.jpg"
+  },
+  {
+    "id": "4386",
+    "name": "Ceafa de porc la gratar",
+    "description": "1 bucata Ceafa porc la gratar",
+    "price": "22,00 lei",
+    "image_path": "images/product_4386.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Ceafa-de-porc-scaled.jpg"
+  },
+  {
+    "id": "4384",
+    "name": "Pulpa de pui dezosata",
+    "description": "1 bucata Pulpa Pui Drzosata",
+    "price": "20,00 lei",
+    "image_path": "images/product_4384.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Pulpa-de-pui-dezosata-scaled.jpg"
+  },
+  {
+    "id": "4382",
+    "name": "Piept de pui Dezosat",
+    "description": "1 bucata Piept de pui Dezosat",
+    "price": "20,00 lei",
+    "image_path": "images/product_4382.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Piept-de-pui-scaled.jpg"
+  },
+  {
+    "id": "4380",
+    "name": "Mititei",
+    "description": "1 bucata = 70g",
+    "price": "7,00 lei",
+    "image_path": "images/product_4380.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Mititei-scaled.jpg"
+  },
+  {
+    "id": "4377",
+    "name": "Carnaciori oltenesti proaspeti",
+    "description": "4 bucati Carnati Proaspeti, mustar inclus",
+    "price": "20,00 lei",
+    "image_path": "images/product_4377.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Carnati-oltenesti-proaspeti-scaled.jpg"
+  },
+  {
+    "id": "4375",
+    "name": "Carnaciori oltenesti afumati",
+    "description": "4 buc Carnati Oltenesti Semi Afumati, mustar inclus",
+    "price": "20,00 lei",
+    "image_path": "images/product_4375.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Carnati-oltenesti-afumati-scaled.jpg"
+  },
+  {
+    "id": "1542",
+    "name": "Frigarui de pui",
+    "description": "Piept Pui, Ardei Gras, Ciuperci",
+    "price": "20,00 lei",
+    "image_path": "images/product_1542.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Frigarui-de-pui-scaled.jpg"
+  },
+  {
+    "id": "4786",
+    "name": "Salata Caesar",
+    "description": "salata, parmezan, crutoane, piept pui, dressing caesar",
+    "price": "30,00 lei",
+    "image_path": "images/product_4786.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Caesar-scaled.jpg"
+  },
+  {
+    "id": "4782",
+    "name": "Salata de rosii si castraveti",
+    "description": "200g",
+    "price": "8,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4780",
+    "name": "Salata de muraturi",
+    "description": "200g",
+    "price": "8,00 lei",
+    "image_path": "images/product_4780.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Castraveti-Murati-scaled.jpg"
+  },
+  {
+    "id": "4778",
+    "name": "Salata de varza",
+    "description": "200g",
+    "price": "7,00 lei",
+    "image_path": "images/product_4778.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Varza-scaled.jpg"
+  },
+  {
+    "id": "4601",
+    "name": "Salata Plevnei",
+    "description": "salata verde, rosii, castraveti, branza, blue cheese, oregano, dressing, sunca, masline",
+    "price": "32,00 lei",
+    "image_path": "images/product_4601.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Plevnei-scaled.jpg"
+  },
+  {
+    "id": "4599",
+    "name": "Salata Halloumi",
+    "description": "mix salata ( iceberg si salata verde), branza gratar, ciuperci trase la tigaie, cimbru, usturoi,dressing\n400g",
+    "price": "31,00 lei",
+    "image_path": "images/product_4599.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Halloumi-scaled.jpg"
+  },
+  {
+    "id": "4597",
+    "name": "Salata Bulgareasca",
+    "description": "ou, sunca, telemea de vaca, rosii, castraveti, salata verde, masline, dressing\n400g",
+    "price": "31,00 lei",
+    "image_path": "images/product_4597.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Bulgareasca-2-scaled.jpg"
+  },
+  {
+    "id": "4397",
+    "name": "Salata Cu ton",
+    "description": "Salata verde, rosii, ton, ceapa, masline, porumb, dressing",
+    "price": "29,00 lei",
+    "image_path": "images/product_4397.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-cu-Ton-scaled.jpg"
+  },
+  {
+    "id": "4395",
+    "name": "Salata Greceasca",
+    "description": "salata verde, rosii, castraveti, branza Akadia, oregano, ceapa, masline, dressing",
+    "price": "28,00 lei",
+    "image_path": "images/product_4395.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Greceasca-scaled.jpg"
+  },
+  {
+    "id": "4393",
+    "name": "Salata De pui",
+    "description": "piept de pui la gratar, salata verde, rosii, castraveti, dressing, branza",
+    "price": "29,00 lei",
+    "image_path": "images/product_4393.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-de-Pui-scaled.jpg"
+  },
+  {
+    "id": "1494",
+    "name": "Salata De sezon",
+    "description": "salata verde, rosii, castraveti, ceapa, masline",
+    "price": "19,00 lei",
+    "image_path": "images/product_1494.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-de-Sezon-scaled.jpg"
+  },
+  {
+    "id": "1493",
+    "name": "Salata Orientala",
+    "description": "cartofi, salata verde, ceapa, masline",
+    "price": "14,00 lei",
+    "image_path": "images/product_1493.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Salata-Orientala-scaled.jpg"
+  },
+  {
+    "id": "4608",
+    "name": "Orez cu ciuperci",
+    "description": "300g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4608.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Orez-cu-Ciuperci-scaled.jpg"
+  },
+  {
+    "id": "4605",
+    "name": "Orez cu legume",
+    "description": "300g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4605.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Orez-cu-Legume-scaled.jpg"
+  },
+  {
+    "id": "4603",
+    "name": "Fasole batuta",
+    "description": "300g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4603.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Fasole-Batuta-scaled.jpg"
+  },
+  {
+    "id": "4336",
+    "name": "Piure de cartofi",
+    "description": "300g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4336.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Piure-de-Cartofi-scaled.jpg"
+  },
+  {
+    "id": "4334",
+    "name": "Cartofi prajiti",
+    "description": "300g",
+    "price": "12,00 lei",
+    "image_path": "images/product_4334.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Cartofi-Prajiti-scaled.jpg"
+  },
+  {
+    "id": "4332",
+    "name": "Cartofi natur",
+    "description": "300g",
+    "price": "12,00 lei",
+    "image_path": "images/product_4332.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Cartofi-Natur-scaled.jpg"
+  },
+  {
+    "id": "4330",
+    "name": "Clatite cu biscuiti si ciocolata",
+    "description": "2 buc/portie\n180g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4330.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Clatite-cu-biscuiti-si-ciocolata-Clatite-cu-Banane-si-ciocolata-Clatite-cu-ciocolata-Clatite-cu-Dulceata-de-Capsuni-scaled.jpg"
+  },
+  {
+    "id": "4328",
+    "name": "Papanasi cu Dulceata",
+    "description": "Dulceata De Afine, Mure sau Visine",
+    "price": "19,00 lei",
+    "image_path": "images/product_4328.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Papanasi-cu-dulceata-scaled.jpg"
+  },
+  {
+    "id": "4326",
+    "name": "Clatite cu banane si ciocolata",
+    "description": "2 buc/portie\n180g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4326.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Clatite-cu-biscuiti-si-ciocolata-Clatite-cu-Banane-si-ciocolata-Clatite-cu-ciocolata-Clatite-cu-Dulceata-de-Capsuni-scaled.jpg"
+  },
+  {
+    "id": "4324",
+    "name": "Clatite Gem sau Ciocolata",
+    "description": "2 buc/portie\n180g",
+    "price": "13,00 lei",
+    "image_path": "images/product_4324.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Clatite-cu-biscuiti-si-ciocolata-Clatite-cu-Banane-si-ciocolata-Clatite-cu-ciocolata-Clatite-cu-Dulceata-de-Capsuni-scaled.jpg"
+  },
+  {
+    "id": "4614",
+    "name": "Smantana",
+    "description": "50g/buc",
+    "price": "2,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4612",
+    "name": "Mustar",
+    "description": "50g/buc",
+    "price": "3,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4610",
+    "name": "Sos rosii dulce/iute",
+    "description": "50g/buc",
+    "price": "3,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4558",
+    "name": "Maioneza cu usturoi",
+    "description": "50g/buc",
+    "price": "3,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "4556",
+    "name": "Sos FFP",
+    "description": "50g/buc",
+    "price": "3,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "5427",
+    "name": "Luni",
+    "description": "Pulpa De Pui Rotisata cu Cartofi Wedges 400g",
+    "price": "25,00 lei",
+    "image_path": "images/product_5427.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2025/03/image00001-3-scaled.jpeg"
+  },
+  {
+    "id": "5439",
+    "name": "Marti",
+    "description": "Chifteluțe marinate cu piure 400g",
+    "price": "25,00 lei",
+    "image_path": "images/product_5439.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2025/03/image00020-scaled-e1742450945923.jpeg"
+  },
+  {
+    "id": "5429",
+    "name": "Miercuri",
+    "description": "Ceafa de Porc Marinata cu Cartofi Wedges 400g",
+    "price": "25,00 lei",
+    "image_path": "",
+    "image_url": ""
+  },
+  {
+    "id": "5432",
+    "name": "Joi",
+    "description": "Ostropel de pui cu piure 400g",
+    "price": "25,00 lei",
+    "image_path": "images/product_5432.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2025/03/image00022-1-scaled-e1742451270195.jpeg"
+  },
+  {
+    "id": "5595",
+    "name": "Vineri",
+    "description": "File crap 150g, Mămăligă 150g, Mujdei de usturoi 50ml",
+    "price": "29,00 lei",
+    "image_path": "images/product_5595.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2026/01/image00013-scaled.jpeg"
+  },
+  {
+    "id": "1498",
+    "name": "Luni",
+    "description": "Meniu crispy 530g\n5 bucăți Crispy pui- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(usturoi)- 50g, chiflă 70g.",
+    "price": "29,00 lei",
+    "image_path": "images/product_1498.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Crispy-sos-usturoi-scaled.jpg"
+  },
+  {
+    "id": "1499",
+    "name": "Marti",
+    "description": "Meniu piept de pui dezosat 530g\n1 bucată Piept pui dezosat- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați), chiflă 70g.",
+    "price": "29,00 lei",
+    "image_path": "images/product_1499.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-piept-de-pui-pe-Grill-1-scaled.jpg"
+  },
+  {
+    "id": "1500",
+    "name": "Miercuri",
+    "description": "Meniu snitel 530g\n1 bucată șnitel- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "29,00 lei",
+    "image_path": "images/product_1500.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Snitel-2-scaled.jpg"
+  },
+  {
+    "id": "1501",
+    "name": "Joi",
+    "description": "Meniu pulpa de pui dezosata 530g\n1 bucată Pulpa Dezosata Pui- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, chiflă 70g.",
+    "price": "29,00 lei",
+    "image_path": "images/product_1501.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Pulpa-de-Pui-dezosata-pe-Grill-2-scaled.jpg"
+  },
+  {
+    "id": "1502",
+    "name": "Vineri",
+    "description": "Meniu shanghai 530g\n4 sau 5 bucăți Pui Shanghai- 180g, garnitură la alegere(cartofi prăjiți/piure/orez cu legume/cartofi natur)- 200g, salată(varză/castraveți murați)- 80g, sos(usturoi)- 50g, chiflă 70g.",
+    "price": "29,00 lei",
+    "image_path": "images/product_1502.jpg",
+    "image_url": "https://ffpdelivery.ro/wp-content/uploads/2023/07/Meniu-Pui-Shanghai-sos-usturoi-scaled.jpg"
+  }
+]
